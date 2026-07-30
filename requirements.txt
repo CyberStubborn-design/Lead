@@ -1,0 +1,24 @@
+# MSG Lead Extractor v12
+
+Upload these files to GitHub.
+
+This ZIP contains both:
+- app.py
+- lead/app.py
+
+Recommended Streamlit main file path:
+lead/app.py
+
+After deploy, page must show:
+VERSION v12 EXCEL FETCH
+
+This version extracts:
+- From / sender name and email
+- RFQ comment block
+- signature title
+- company
+- phone and extension
+- address/city/state/zip/country
+- website
+- PDF attachment names
+- Excel and CSV downloads
